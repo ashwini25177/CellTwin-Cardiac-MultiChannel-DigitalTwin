@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480">
+<rect width="860" height="480" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="28" y="34" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a">FDA CiPA 12-Drug Virtual Trial: Predicted ΔAPD90 (ms) @ 3× Free Cmax</text>
+<text x="28" y="54" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Non-Failing human virtual hearts (n=14)  •  Verapamil &amp; Diltiazem correctly show shortening despite hERG block</text>
+<rect x="140" y="68" width="12" height="12" rx="2" fill="#e11d48"/>
+<text x="157" y="78" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">High TdP Risk</text>
+<rect x="270" y="68" width="12" height="12" rx="2" fill="#d97706"/>
+<text x="287" y="78" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Intermediate TdP Risk</text>
+<rect x="400" y="68" width="12" height="12" rx="2" fill="#0f766e"/>
+<text x="417" y="78" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Low TdP Risk</text>
+<line x1="151.9" y1="96" x2="151.9" y2="424" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="151.9" y="442" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">-150</text>
+<line x1="270.4" y1="96" x2="270.4" y2="424" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="270.4" y="442" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">-50</text>
+<line x1="329.6" y1="96" x2="329.6" y2="424" stroke="#475569" />
+<text x="329.6" y="442" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">+0</text>
+<line x1="448.1" y1="96" x2="448.1" y2="424" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="448.1" y="442" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">+100</text>
+<line x1="566.7" y1="96" x2="566.7" y2="424" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="566.7" y="442" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">+200</text>
+<line x1="685.2" y1="96" x2="685.2" y2="424" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="685.2" y="442" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">+300</text>
+<text x="460.0" y="464" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">Mean ΔAPD90 (ms) Relative to Baseline</text>
+<text x="130" y="414.3" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">diltiazem</text>
+<rect x="196.5" y="401.9" width="133.1" height="16.9" rx="3.5" fill="#0f766e" opacity="0.9"/>
+<text x="189.5" y="414.3" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">-112.3 ms</text>
+<text x="130" y="387.0" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">verapamil</text>
+<rect x="316.1" y="374.5" width="13.5" height="16.9" rx="3.5" fill="#0f766e" opacity="0.9"/>
+<text x="309.1" y="387.0" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">-11.4 ms</text>
+<text x="130" y="359.7" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">chlorpromazine</text>
+<rect x="329.6" y="347.2" width="27.0" height="16.9" rx="3.5" fill="#d97706" opacity="0.9"/>
+<text x="363.7" y="359.7" text-anchor="start" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">+22.8 ms</text>
+<text x="130" y="332.3" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">mexiletine</text>
+<rect x="329.6" y="319.9" width="38.2" height="16.9" rx="3.5" fill="#0f766e" opacity="0.9"/>
+<text x="374.8" y="332.3" text-anchor="start" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">+32.2 ms</text>
+<text x="130" y="305.0" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">ondansetron</text>
+<rect x="329.6" y="292.5" width="48.0" height="16.9" rx="3.5" fill="#d97706" opacity="0.9"/>
+<text x="384.6" y="305.0" text-anchor="start" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">+40.5 ms</text>
+<text x="130" y="277.7" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">sotalol</text>
+<rect x="329.6" y="265.2" width="94.3" height="16.9" rx="3.5" fill="#e11d48" opacity="0.9"/>
+<text x="431.0" y="277.7" text-anchor="start" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">+79.6 ms</text>
+<text x="130" y="250.3" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">terfenadine</text>
+<rect x="329.6" y="237.9" width="100.5" height="16.9" rx="3.5" fill="#d97706" opacity="0.9"/>
+<text x="437.1" y="250.3" text-anchor="start" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">+84.8 ms</text>
+<text x="130" y="223.0" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">ranolazine</text>
+<rect x="329.6" y="210.5" width="122.5" height="16.9" rx="3.5" fill="#0f766e" opacity="0.9"/>
+<text x="459.2" y="223.0" text-anchor="start" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">+103.4 ms</text>
+<text x="130" y="195.7" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">cisapride</text>
+<rect x="329.6" y="183.2" width="131.9" height="16.9" rx="3.5" fill="#d97706" opacity="0.9"/>
+<text x="468.5" y="195.7" text-anchor="start" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">+111.3 ms</text>
+<text x="130" y="168.3" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">dofetilide</text>
+<rect x="329.6" y="155.9" width="161.5" height="16.9" rx="3.5" fill="#e11d48" opacity="0.9"/>
+<text x="498.2" y="168.3" text-anchor="start" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">+136.3 ms</text>
+<text x="130" y="141.0" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">bepridil</text>
+<rect x="329.6" y="128.5" width="179.1" height="16.9" rx="3.5" fill="#e11d48" opacity="0.9"/>
+<text x="515.7" y="141.0" text-anchor="start" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">+151.1 ms</text>
+<text x="130" y="113.7" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">quinidine</text>
+<rect x="329.6" y="101.2" width="397.2" height="16.9" rx="3.5" fill="#e11d48" opacity="0.9"/>
+<text x="733.8" y="113.7" text-anchor="start" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">+335.1 ms</text>
+</svg>

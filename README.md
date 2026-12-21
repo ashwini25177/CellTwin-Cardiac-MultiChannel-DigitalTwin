@@ -18,6 +18,9 @@ Organ-scale digital twins (such as the FDA-collaborative *Living Heart Project* 
 ## Key Real-Data Results
 
 ### 1. Heart Failure Ion-Channel Remodeling (`GSE116250`)
+
+![Real Human Heart Failure Ion-Channel Remodeling](figures/fig1_heart_failure_remodeling.svg)
+
 Median expression (`RPKM`) relative to Non-Failing (`NF`) hearts *(using medians for robustness against extreme RNA-seq outlier entries observed in `SCN5A`)*:
 
 | Gene | Channel / Role | NF Median (RPKM) | DCM Median (`log2FC`) | ICM Median (`log2FC`) |
@@ -38,6 +41,10 @@ Downregulation of **`KCNH2` (hERG)** in failing human myocardium naturally prolo
 - **ICM (`n=13`):** `320.7 ms` (**+29.9 ms**)
 
 ### 3. Validation vs. Official FDA CiPA TdP Risk (768 Patient × Drug Trials @ 3× Free `Cmax`)
+
+![FDA CiPA 12-Drug Virtual Trial ΔAPD90](figures/fig2_cipa_delta_apd90.svg)
+
+![Validation Against Official FDA CiPA TdP Risk](figures/fig3_validation_spearman.svg)
 
 | Method | Spearman `ρ` vs. FDA CiPA TdP Risk (`0/1/2`) |
 | :--- | :---: |
@@ -61,7 +68,12 @@ Downregulation of **`KCNH2` (hERG)** in failing human myocardium naturally prolo
 ├── src/
 │   ├── 01_prepare_data.py          # Parses GSE116250 + FDA CiPA into processed CSVs
 │   ├── 02_electrophysiology_model.py  # Hill equation block + buffered mRNA->g + AP simulator
-│   └── 03_run_celltwin_real.py     # Runs 64 x 12 = 768 patient-drug virtual trials & metrics
+│   ├── 03_run_celltwin_real.py     # Runs 64 x 12 = 768 patient-drug virtual trials & metrics
+│   └── 04_generate_figures.py      # Publication-quality vector SVG chart generator
+├── figures/
+│   ├── fig1_heart_failure_remodeling.svg
+│   ├── fig2_cipa_delta_apd90.svg
+│   └── fig3_validation_spearman.svg
 ├── results/
 │   ├── real_expression_summary.csv
 │   ├── cipa_drug_risk_benchmark.csv
