@@ -1,0 +1,31 @@
+{
+  "n_real_patients": 64,
+  "cohort_counts": {
+    "DCM": 37,
+    "NF": 14,
+    "ICM": 13
+  },
+  "n_fda_cipa_drugs": 12,
+  "total_patient_drug_simulations": 768,
+  "cmax_multiplier": 3.0,
+  "spearman_rho_hERG_only_vs_CiPA": 0.503,
+  "spearman_rho_CellTwin_NF_deltaAPD90_vs_CiPA": 0.71,
+  "spearman_rho_CellTwin_DCM_deltaAPD90_vs_CiPA": 0.739,
+  "baseline_cohort_means": {
+    "DCM": {
+      "base_APD90_ms": 316.05,
+      "base_RMP_mV": -85.47,
+      "base_CV_proxy_cm_s": 60.27
+    },
+    "ICM": {
+      "base_APD90_ms": 320.72,
+      "base_RMP_mV": -85.31,
+      "base_CV_proxy_cm_s": 59.75
+    },
+    "NF": {
+      "base_APD90_ms": 290.78,
+      "base_RMP_mV": -85.14,
+      "base_CV_proxy_cm_s": 60.95
+    }
+  }
+}

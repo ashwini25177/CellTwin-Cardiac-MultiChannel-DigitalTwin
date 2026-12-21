@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.egg-info/
+.ipynb_checkpoints/
+# Large raw expression matrix downloaded via script (keep provenance JSON tracked)
+data/raw/*.txt.gz
+# Exclude early synthetic prototype script & outputs from real-data repo
+celltwin_heart.py
+outputs/

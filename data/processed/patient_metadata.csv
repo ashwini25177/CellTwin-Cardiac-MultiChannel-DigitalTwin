@@ -1,0 +1,65 @@
+sample_id,geo_accession,tissue,disease,age,sex,cohort
+NF1,GSM3219558,left ventricle,non-failing,43,Male,NF
+NF10,GSM3219559,left ventricle,non-failing,54,Male,NF
+NF11,GSM3219560,left ventricle,non-failing,41,Female,NF
+NF12,GSM3219561,left ventricle,non-failing,56,Female,NF
+NF13,GSM3219562,left ventricle,non-failing,58,Female,NF
+NF14,GSM3219563,left ventricle,non-failing,60,Male,NF
+NF15,GSM3219564,left ventricle,non-failing,52,Male,NF
+NF2,GSM3219565,left ventricle,non-failing,46,Male,NF
+NF3,GSM3219566,left ventricle,non-failing,60,Male,NF
+NF4,GSM3219567,left ventricle,non-failing,46,Male,NF
+NF5,GSM3219568,left ventricle,non-failing,40,Male,NF
+NF6,GSM3219569,left ventricle,non-failing,54,Male,NF
+NF7,GSM3219570,left ventricle,non-failing,31,Male,NF
+NF8,GSM3219571,left ventricle,non-failing,46,Male,NF
+DCM2,GSM3219572,left ventricle,dilated cardiomyopathy,38,Male,DCM
+DCM3,GSM3219573,left ventricle,dilated cardiomyopathy,66,Male,DCM
+DCM4,GSM3219574,left ventricle,dilated cardiomyopathy,26,Male,DCM
+DCM6,GSM3219575,left ventricle,dilated cardiomyopathy,66,Female,DCM
+DCM8,GSM3219576,left ventricle,dilated cardiomyopathy,57,Male,DCM
+DCM11,GSM3219577,left ventricle,dilated cardiomyopathy,59,Female,DCM
+DCM12,GSM3219578,left ventricle,dilated cardiomyopathy,51,Male,DCM
+DCM13,GSM3219579,left ventricle,dilated cardiomyopathy,27,Male,DCM
+DCM14,GSM3219580,left ventricle,dilated cardiomyopathy,47,Male,DCM
+DCM16,GSM3219581,left ventricle,dilated cardiomyopathy,51,Female,DCM
+DCM17,GSM3219582,left ventricle,dilated cardiomyopathy,49,Male,DCM
+DCM18,GSM3219583,left ventricle,dilated cardiomyopathy,29,Male,DCM
+DCM19,GSM3219584,left ventricle,dilated cardiomyopathy,57,Male,DCM
+DCM20,GSM3219585,left ventricle,dilated cardiomyopathy,45,Male,DCM
+DCM21,GSM3219586,left ventricle,dilated cardiomyopathy,52,Male,DCM
+DCM22,GSM3219587,left ventricle,dilated cardiomyopathy,65,Male,DCM
+DCM24,GSM3219588,left ventricle,dilated cardiomyopathy,63,Male,DCM
+DCM26,GSM3219589,left ventricle,dilated cardiomyopathy,39,Male,DCM
+DCM28,GSM3219590,left ventricle,dilated cardiomyopathy,43,Male,DCM
+DCM29,GSM3219591,left ventricle,dilated cardiomyopathy,41,Male,DCM
+DCM31,GSM3219592,left ventricle,dilated cardiomyopathy,20,Male,DCM
+DCM32,GSM3219593,left ventricle,dilated cardiomyopathy,21,Male,DCM
+DCM33,GSM3219594,left ventricle,dilated cardiomyopathy,64,Male,DCM
+DCM34,GSM3219595,left ventricle,dilated cardiomyopathy,59,Male,DCM
+DCM35,GSM3219596,left ventricle,dilated cardiomyopathy,57,Female,DCM
+DCM38,GSM3219597,left ventricle,dilated cardiomyopathy,52,Male,DCM
+DCM39,GSM3219598,left ventricle,dilated cardiomyopathy,65,Male,DCM
+DCM43,GSM3219599,left ventricle,dilated cardiomyopathy,28,Male,DCM
+DCM44,GSM3219600,left ventricle,dilated cardiomyopathy,66,Male,DCM
+DCM46,GSM3219601,left ventricle,dilated cardiomyopathy,46,Female,DCM
+DCM72,GSM3219602,left ventricle,dilated cardiomyopathy,61,Male,DCM
+DCM73,GSM3219603,left ventricle,dilated cardiomyopathy,49,Male,DCM
+DCM74,GSM3219604,left ventricle,dilated cardiomyopathy,55,Male,DCM
+DCM75,GSM3219605,left ventricle,dilated cardiomyopathy,43,Female,DCM
+DCM76,GSM3219606,left ventricle,dilated cardiomyopathy,47,Male,DCM
+DCM77,GSM3219607,left ventricle,dilated cardiomyopathy,44,Male,DCM
+DCM78,GSM3219608,left ventricle,dilated cardiomyopathy,57,Female,DCM
+ICM47,GSM3219609,left ventricle,ischemic cardiomyopathy,63,Male,ICM
+ICM49,GSM3219610,left ventricle,ischemic cardiomyopathy,56,Male,ICM
+ICM50,GSM3219611,left ventricle,ischemic cardiomyopathy,55,Male,ICM
+ICM52,GSM3219612,left ventricle,ischemic cardiomyopathy,49,Male,ICM
+ICM53,GSM3219613,left ventricle,ischemic cardiomyopathy,54,Male,ICM
+ICM54,GSM3219614,left ventricle,ischemic cardiomyopathy,56,Female,ICM
+ICM55,GSM3219615,left ventricle,ischemic cardiomyopathy,60,Female,ICM
+ICM56,GSM3219616,left ventricle,ischemic cardiomyopathy,56,Male,ICM
+ICM58,GSM3219617,left ventricle,ischemic cardiomyopathy,62,Male,ICM
+ICM59,GSM3219618,left ventricle,ischemic cardiomyopathy,49,Male,ICM
+ICM61,GSM3219619,left ventricle,ischemic cardiomyopathy,61,Male,ICM
+ICM63,GSM3219620,left ventricle,ischemic cardiomyopathy,55,Female,ICM
+ICM64,GSM3219621,left ventricle,ischemic cardiomyopathy,58,Male,ICM
